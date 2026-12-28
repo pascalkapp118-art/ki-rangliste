@@ -12,7 +12,7 @@ a{color:var(--accent2)}button,input,select{font:inherit}button{cursor:pointer}
 .wrap{max-width:1180px;margin:0 auto;padding:24px 16px 90px}
 .hero{padding:30px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,rgba(124,92,255,.22),rgba(0,194,168,.10)),var(--panel);box-shadow:var(--shadow)}
 .eyebrow{letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:800;font-size:.78rem}h1{font-size:clamp(2rem,5vw,4rem);line-height:1;margin:.35rem 0}.sub{color:var(--muted);max-width:760px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:14px}.stat b{font-size:1.55rem;display:block}.stat span{color:var(--muted);font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:14px}.stat b{font-size:1.55rem;display:block}.stat span{color:var(--muted);font-size:.9rem}.stat small{display:block;color:var(--muted);font-size:.8rem;margin-top:3px}
 .progress{height:12px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:16px}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .5s}
 .toolbar{position:sticky;top:10px;z-index:20;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:10px;margin:18px 0;padding:12px;border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(14px);box-shadow:var(--shadow)}
 .toolbar input,.toolbar select,.btn{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:0 12px}.btn:hover{border-color:var(--accent)}
@@ -57,9 +57,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
 <h1>KI-Rangliste</h1>
 <p class="sub">Eine flache Rangliste: Modelle mit Tarif stehen nach dem Mittelwert der Prüfer-Punktzahlen sortiert oben, Platz 1 mit dem höchsten Mittelwert. Darunter folgen die noch ausstehenden Tarife ohne Platznummer.</p>
 <div class="stats">
-<div class="stat"><b id="doneCount">0 / 79</b><span>bewertet</span></div>
-<div class="stat"><b id="pilotCount">3</b><span>im Pilotlauf</span></div>
-<div class="stat"><b>28.12.2026</b><span>Stichtag</span></div>
+<div class="stat"><b id="fullRunCount">3</b><span>Vollläufe abgeschlossen</span><small id="fullRunNames">Muse · ChatGPT Dot · Gemini</small></div>
+<div class="stat"><b id="totalScores">220</b><span>Einzelbewertungen</span><small id="scoreReviewers">von 3 Prüfern</small></div>
+<div class="stat"><b>28.12.2026</b><span>Starttag</span></div>
 <div class="stat"><b id="updatedAt">28.12.2026</b><span>letztes Update</span></div>
 </div>
 <div class="progress" aria-label="Bewertungsfortschritt"><i id="progressBar"></i></div>
@@ -175,7 +175,36 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
     ],
     "rankedEntries": 79,
     "scorePrecision": "one_decimal",
-    "scoreDisplayRule": "Keine Halbpunkt-Rundung: Kriterienscore ist der exakte Durchschnitt der fünf Helfer-Werte mit einer Nachkommastelle; Gesamtpunktzahl ist die Summe der 20 Kriterien-Durchschnitte, ebenfalls eine Nachkommastelle. Anzeige immer mit genau einer Nachkommastelle im deutschen Format, z. B. 82,4."
+    "scoreDisplayRule": "Keine Halbpunkt-Rundung: Kriterienscore ist der exakte Durchschnitt der fünf Helfer-Werte mit einer Nachkommastelle; Gesamtpunktzahl ist die Summe der 20 Kriterien-Durchschnitte, ebenfalls eine Nachkommastelle. Anzeige immer mit genau einer Nachkommastelle im deutschen Format, z. B. 82,4.",
+    "fullRuns": [
+      {
+        "id": "muse",
+        "label": "Muse",
+        "scoreCount": 73
+      },
+      {
+        "id": "pruefer_2",
+        "label": "ChatGPT Dot",
+        "scoreCount": 73
+      },
+      {
+        "id": "pruefer_3",
+        "label": "Gemini",
+        "scoreCount": 74
+      }
+    ],
+    "fullRunCount": 3,
+    "totalReviewerScores": 220,
+    "activeReviewerCount": 3,
+    "reviewerScoreCounts": {
+      "muse": 73,
+      "pruefer_2": 73,
+      "pruefer_3": 74,
+      "pruefer_4": 0,
+      "pruefer_5": 0
+    },
+    "last_updated": "2026-12-28T19:39:25+01:00",
+    "lastUpdatedDisplay": "28.12.2026, 19:39 Uhr"
   },
   "criteria": [
     {
@@ -76277,7 +76306,11 @@ function normalizeEntry(e, originalIndex){
 }
 const DATA = {
   cutoff: RAW.meta?.asOf || '28.12.2026',
-  updated: (RAW.meta?.updatedAt || '2026-12-28').slice(0,10).split('-').reverse().join('.'),
+  updated: RAW.meta?.lastUpdatedDisplay || (RAW.meta?.updatedAt || '2026-12-28').slice(0,10).split('-').reverse().join('.'),
+  fullRunCount: RAW.meta?.fullRunCount ?? 0,
+  fullRunNames: (RAW.meta?.fullRuns || []).map(r=>r.label).join(' · '),
+  totalScores: RAW.meta?.totalReviewerScores ?? 0,
+  activeReviewers: RAW.meta?.activeReviewerCount ?? 0,
   entries: (RAW.entries || []).map(normalizeEntry)
 };
 const $=s=>document.querySelector(s);
@@ -76457,8 +76490,10 @@ function rowHTML(e){
 }
 function render(){
  const all=DATA.entries, done=all.filter(e=>e.meanScore!==null);
- $('#doneCount').textContent=`${done.length} / ${all.length}`;
- $('#pilotCount').textContent=all.filter(e=>e.status==='pilot').length;
+ $('#fullRunCount').textContent=DATA.fullRunCount;
+ $('#fullRunNames').textContent=DATA.fullRunNames;
+ $('#totalScores').textContent=DATA.totalScores;
+ $('#scoreReviewers').textContent=`von ${DATA.activeReviewers} Prüfern`;
  $('#updatedAt').textContent=DATA.updated;
  $('#progressBar').style.width=(done.length/all.length*100)+'%';
  const ordered=defaultOrderedEntries();
