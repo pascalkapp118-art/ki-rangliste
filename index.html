@@ -39,7 +39,7 @@ section.card,details.card{border:1px solid var(--line);border-radius:var(--radiu
 .price{font-weight:800;text-align:right}.score{text-align:right}.score b{font-size:1.25rem}.bar{height:8px;background:var(--panel2);border-radius:999px;overflow:hidden;margin-top:6px;border:1px solid var(--line)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .chev{font-size:1.3rem;color:var(--muted);transition:transform .2s}.row.open .chev{transform:rotate(180deg)}
 .detail{display:none;padding:0 18px 20px 122px}.row.open .detail{display:block}
-.detailgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.crit{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--panel2);align-self:start}.crittop{display:flex;justify-content:space-between;gap:10px;font-weight:750}.crittop span:last-child{white-space:nowrap}.crit-summary{color:var(--muted);margin:8px 0 10px;font-size:.92rem;line-height:1.45}.crit-foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.confidence-chip{font-size:.72rem;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);background:var(--panel)}.crit-details{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}.crit-details>summary{cursor:pointer;color:var(--text);font-weight:800;font-size:.86rem;list-style:none;display:flex;justify-content:space-between;gap:8px}.crit-details>summary::-webkit-details-marker{display:none}.crit-details>summary::after{content:'⌄';color:var(--muted);transition:transform .2s}.crit-details[open]>summary::after{transform:rotate(180deg)}.crit-detail-body{color:var(--muted);font-size:.86rem;line-height:1.5;margin-top:8px}.crit-detail-body p{margin:6px 0}.crit-detail-body ul{margin:6px 0;padding-left:18px}.crit-detail-body li{margin:5px 0}.score-line{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.score-pill{border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:var(--panel);color:var(--text);font-variant-numeric:tabular-nums}.meta{color:var(--muted);font-size:.85rem}
+.detailgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.crit{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--panel2);align-self:start}.crittop{display:flex;justify-content:space-between;gap:10px;font-weight:750}.crittop span:last-child{white-space:nowrap}.crit-basis{font-weight:400;color:var(--muted);font-size:.78rem}.crit-summary{color:var(--muted);margin:8px 0 10px;font-size:.92rem;line-height:1.45}.crit-foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.confidence-chip{font-size:.72rem;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);background:var(--panel)}.crit-details{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}.crit-details>summary{cursor:pointer;color:var(--text);font-weight:800;font-size:.86rem;list-style:none;display:flex;justify-content:space-between;gap:8px}.crit-details>summary::-webkit-details-marker{display:none}.crit-details>summary::after{content:'⌄';color:var(--muted);transition:transform .2s}.crit-details[open]>summary::after{transform:rotate(180deg)}.crit-detail-body{color:var(--muted);font-size:.86rem;line-height:1.5;margin-top:8px}.crit-detail-body p{margin:6px 0}.crit-detail-body ul{margin:6px 0;padding-left:18px}.crit-detail-body li{margin:5px 0}.score-line{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.score-pill{border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:var(--panel);color:var(--text);font-variant-numeric:tabular-nums}.meta{color:var(--muted);font-size:.85rem}
 .comparecheck{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem;margin-top:12px}
 details.card>summary{cursor:pointer;padding:18px 20px;font-weight:900;font-size:1.1rem;list-style:none}details.card>summary::-webkit-details-marker{display:none}.inside{padding:0 20px 20px;color:var(--muted)}.inside li{margin:7px 0}
 .criteria-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0;list-style:none}.criteria-list li{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel2);color:var(--text);display:flex;justify-content:space-between;gap:10px}
@@ -177,8 +177,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
     "rankedEntries": 79,
     "scorePrecision": "one_decimal",
     "scoreDisplayRule": "Keine Halbpunkt-Rundung: Kriterienscore ist der exakte Durchschnitt der fünf Helfer-Werte mit einer Nachkommastelle; Gesamtpunktzahl ist die Summe der 20 Kriterien-Durchschnitte, ebenfalls eine Nachkommastelle. Anzeige immer mit genau einer Nachkommastelle im deutschen Format, z. B. 82,4.",
-    "last_updated": "2026-12-28T19:45:51+01:00",
-    "lastUpdatedDisplay": "28.12.2026, 19:45 Uhr",
+    "last_updated": "2026-12-28T19:51:59+01:00",
+    "lastUpdatedDisplay": "28.12.2026, 19:51 Uhr",
     "fullRuns": [
       {
         "id": "muse",
@@ -80831,10 +80831,15 @@ function detailHTML(e){
  const crit=order.map(i=>{
   const c=CRITERIA[i];
   const d=(e.criteria||[])[i]||{};
-  const pct=d.score==null?0:Math.max(0,Math.min(100,d.score/c.max*100));
+  // Kopfzeile der Kachel: Normalerweise der Muse-Kriterienwert. Bei
+  // Selbstprüfungsverbot zählt der Muse-Wert nicht – dort zeigt die
+  // Kopfzeile den zählenden Prüfer-Mittelwert (aktuell nur ChatGPT Dot)
+  // samt Datenbasis-Beschriftung.
+  const headScore=e.selfReviewBan?d.reviewerAverage:d.score;
+  const pct=headScore==null?0:Math.max(0,Math.min(100,headScore/c.max*100));
   const uncertainties=uniqueTexts(d.uncertainties||[]);
   return `<article class="crit${i===selIdx?' selected':''}">
-   <div class="crittop"><span>${i+1}. ${esc(c.name)}${i===selIdx?' <span class="chip sel">Gewähltes Kriterium</span>':''}</span><span>${fmt(d.score)} / ${c.max}</span></div>
+   <div class="crittop"><span>${i+1}. ${esc(c.name)}${i===selIdx?' <span class="chip sel">Gewähltes Kriterium</span>':''}</span><span>${fmt(headScore)} / ${c.max}${e.selfReviewBan&&d.critBasis?` <small class="crit-basis">(${esc(d.critBasis)})</small>`:''}</span></div>
    <div class="bar"><i style="width:${pct}%"></i></div>
    <p class="crit-summary">${esc(shortSummary(d))}</p>
    ${d.confidence?`<div class="crit-foot"><span class="confidence-chip">Vertrauen: ${esc(d.confidence)}</span></div>`:''}
