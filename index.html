@@ -35,7 +35,7 @@ section.card,details.card{border:1px solid var(--line);border-radius:var(--radiu
 .avatar.logo svg{width:64%;height:64%;display:block}
 .flag{width:21px;height:21px;flex:0 0 21px;border-radius:50%;overflow:hidden;display:inline-block;box-shadow:0 0 0 1px var(--line)}
 .flag svg{width:100%;height:100%;display:block}
-.country-us{--country-accent:#6366f1}.country-cn{--country-accent:#dc2626}.country-fr{--country-accent:#0ea5e9}.country-de{--country-accent:#eab308}.country-de .country-code{color:#1f2937}.country-sg{--country-accent:#f97316}.chip.status-small{font-size:.68rem;opacity:.85}.descriptors{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.desc-chip{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);background:var(--panel2);font-weight:700}.desc-chip.strong{color:#86efac;background:rgba(34,197,94,.14);border-color:rgba(34,197,94,.48)}.desc-chip.weak{color:#fca5a5;background:rgba(239,68,68,.13);border-color:rgba(239,68,68,.46)}.desc-chip.neutral{color:#bfdbfe;background:rgba(59,130,246,.12);border-color:rgba(59,130,246,.42)}html[data-theme=light] .desc-chip.strong{color:#166534;background:#dcfce7;border-color:#86efac}html[data-theme=light] .desc-chip.weak{color:#991b1b;background:#fee2e2;border-color:#fca5a5}html[data-theme=light] .desc-chip.neutral{color:#1e40af;background:#dbeafe;border-color:#93c5fd}
+.country-us{--country-accent:#6366f1}.country-cn{--country-accent:#dc2626}.country-fr{--country-accent:#0ea5e9}.country-de{--country-accent:#eab308}.country-de .country-code{color:#1f2937}.country-sg{--country-accent:#f97316}.chip.status-small{font-size:.68rem;opacity:.85}.mode-badge{--mode:#94a3b8;display:inline-flex;align-items:center;gap:5px;font-size:.75rem;font-weight:800;border-radius:999px;padding:2px 8px;border:1px solid color-mix(in srgb,var(--mode) 55%,var(--line));background:color-mix(in srgb,var(--mode) 16%,var(--panel2));color:color-mix(in srgb,var(--mode) 68%,#fff)}.mode-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--mode);flex:0 0 7px}html[data-theme=light] .mode-badge{color:color-mix(in srgb,var(--mode) 60%,#000);background:color-mix(in srgb,var(--mode) 18%,#fff);border-color:color-mix(in srgb,var(--mode) 60%,var(--line))}.mode-codex{--mode:#a78bfa}.mode-claude-code{--mode:#fb923c}.mode-antigravity{--mode:#60a5fa}.mode-comet{--mode:#2dd4bf}.mode-computer{--mode:#818cf8}.mode-grok-build{--mode:#fb7185}.mode-kimi-code{--mode:#22d3ee}.mode-vibe-code{--mode:#f472b6}.mode-glm-code{--mode:#a3e635}.mode-minimax-code{--mode:#e879f9}.mode-agent-mode{--mode:#fbbf24}.mode-copilot-coding-agent{--mode:#4ade80}.descriptors{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.desc-chip{font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);background:var(--panel2);font-weight:700}.desc-chip.strong{color:#86efac;background:rgba(34,197,94,.14);border-color:rgba(34,197,94,.48)}.desc-chip.weak{color:#fca5a5;background:rgba(239,68,68,.13);border-color:rgba(239,68,68,.46)}.desc-chip.neutral{color:#bfdbfe;background:rgba(59,130,246,.12);border-color:rgba(59,130,246,.42)}html[data-theme=light] .desc-chip.strong{color:#166534;background:#dcfce7;border-color:#86efac}html[data-theme=light] .desc-chip.weak{color:#991b1b;background:#fee2e2;border-color:#fca5a5}html[data-theme=light] .desc-chip.neutral{color:#1e40af;background:#dbeafe;border-color:#93c5fd}
 .price{font-weight:800;text-align:right}.score{text-align:right}.score b{font-size:1.25rem}.bar{height:8px;background:var(--panel2);border-radius:999px;overflow:hidden;margin-top:6px;border:1px solid var(--line)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .chev{font-size:1.3rem;color:var(--muted);transition:transform .2s}.row.open .chev{transform:rotate(180deg)}
 .detail{display:none;padding:0 18px 20px 122px}.row.open .detail{display:block}
@@ -122,7 +122,7 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
     "title": "KI-Rangliste",
     "schemaVersion": 2,
     "asOf": "2026-12-28",
-    "updatedAt": "2026-12-28T18:17:33+01:00",
+    "updatedAt": "2026-12-28T19:12:00+01:00",
     "totalEntries": 79,
     "completedEntries": 0,
     "provisionalEntries": 73,
@@ -1150,6 +1150,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Kostenlos",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -2002,6 +2005,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Faire Tarifstufen",
         "Kaum Agentenarbeit"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -2848,6 +2854,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -3710,6 +3719,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Starkes Modell",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -4571,6 +4583,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Schnell & zuverlässig",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -5433,6 +5448,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Große Modellwahl",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Codex"
       ]
     },
     {
@@ -6290,7 +6308,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Kostenlos",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "claude-pro",
@@ -7142,6 +7161,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Starkes Modell",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Claude Code"
       ]
     },
     {
@@ -8002,6 +8024,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Große Modellwahl",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Claude Code"
       ]
     },
     {
@@ -8862,6 +8887,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Große Modellwahl",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Claude Code"
       ]
     },
     {
@@ -9716,6 +9744,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Gute Preis-Leistung",
         "Kostenlos",
         "Kaum Modellwahl"
+      ],
+      "mode_badges": [
+        "Antigravity"
       ]
     },
     {
@@ -10572,6 +10603,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Faire Tarifstufen",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "Antigravity"
       ]
     },
     {
@@ -11433,6 +11467,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Große Modellwahl",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Antigravity"
       ]
     },
     {
@@ -12294,6 +12331,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Kontingent-Stufe 5×",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Antigravity"
       ]
     },
     {
@@ -13155,6 +13195,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Kontingent-Stufe 20×",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Antigravity"
       ]
     },
     {
@@ -14013,7 +14056,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Gute Preis-Leistung",
         "Recherche-Spezialist",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "perplexity-pro",
@@ -14926,6 +14970,10 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Recherche-Spezialist",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Comet",
+        "Computer"
       ]
     },
     {
@@ -15839,6 +15887,10 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Recherche-Spezialist",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Comet",
+        "Computer"
       ]
     },
     {
@@ -16754,7 +16806,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Gute Preis-Leistung",
         "Nur-Free-Produkt",
         "Daten in China"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "kimi-free",
@@ -17668,7 +17721,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Gute Preis-Leistung",
         "Kostenlos",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "kimi-19-usd-stufe",
@@ -18584,6 +18638,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Große Modellwahl",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Kimi Code"
       ]
     },
     {
@@ -19500,6 +19557,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Kimi Code"
       ]
     },
     {
@@ -20416,6 +20476,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Kimi Code"
       ]
     },
     {
@@ -21332,6 +21395,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Kimi Code"
       ]
     },
     {
@@ -22246,7 +22312,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Kostenlos",
         "Kleines Kontingent"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "qwen-plus",
@@ -23158,7 +23225,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "qwen-pro",
@@ -24070,7 +24138,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "meta-ai-free",
@@ -24986,7 +25055,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Meta-Produkt",
         "Kostenlos",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "meta-one-core",
@@ -25901,7 +25971,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Meta-Produkt",
         "Social-Medien-Bündel",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "meta-one-premium",
@@ -26816,7 +26887,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Meta-Produkt",
         "Social-Medien-Bündel",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "muse-free",
@@ -27732,7 +27804,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Persönlicher Agent",
         "Meta-Produkt",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "muse-power",
@@ -28579,7 +28652,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Persönlicher Agent",
         "Meta-Produkt",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "muse-maximum",
@@ -29494,7 +29568,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Persönlicher Agent",
         "Meta-Produkt",
         "Wartet auf Fremdbewertung"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "grok-free",
@@ -30408,7 +30483,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Faire Tarifstufen",
         "Kostenlos",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "grok-plus",
@@ -31320,7 +31396,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Gute Preis-Leistung",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "grok-premium",
@@ -32232,6 +32309,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Grok Build"
       ]
     },
     {
@@ -33144,6 +33224,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Grok Build"
       ]
     },
     {
@@ -34058,6 +34141,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Großer Funktionsumfang",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Grok Build"
       ]
     },
     {
@@ -34918,7 +35004,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Bündel mit Office",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "copilot-in-microsoft-365-personal",
@@ -35751,7 +35838,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Bündel mit Office",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "copilot-in-microsoft-365-family",
@@ -36556,7 +36644,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Bündel mit Office",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "copilot-in-microsoft-365-premium",
@@ -37407,7 +37496,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Bündel mit Office",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "copilot-in-microsoft-365-pro",
@@ -38242,7 +38332,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Bündel mit Office",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "mistral-vibe-free",
@@ -39102,6 +39193,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Kostenlos",
         "Kleines Kontingent"
+      ],
+      "mode_badges": [
+        "Vibe Code"
       ]
     },
     {
@@ -39958,6 +40052,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Viele Integrationen",
         "Kaum Modellwahl"
+      ],
+      "mode_badges": [
+        "Vibe Code"
       ]
     },
     {
@@ -40796,6 +40893,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
       "descriptors": [
         "Viele Integrationen",
         "Schwache Preis-Leistung"
+      ],
+      "mode_badges": [
+        "Vibe Code"
       ]
     },
     {
@@ -41700,7 +41800,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Arbeitsagent",
         "Kaum Modellwahl"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "manus-pro-20-usd",
@@ -42605,7 +42706,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Credit-Mengenstufe",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "manus-pro-40-usd",
@@ -43498,7 +43600,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Credit-Mengenstufe",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "manus-pro-200-usd",
@@ -44387,7 +44490,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großes Kontingent",
         "Nur Credit-Mengenstufe",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "cue-by-manus-plus",
@@ -45284,7 +45388,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Persönlicher Agent",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "cue-by-manus-pro",
@@ -46169,7 +46274,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Persönlicher Agent",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "cue-by-manus-max",
@@ -47050,7 +47156,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Viele Integrationen",
         "Persönlicher Agent",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "doubao-free",
@@ -47992,7 +48099,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "In DE nicht verfügbar",
         "Kostenlos",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "genspark-free",
@@ -48896,7 +49004,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Arbeitsagent",
         "Kleines Kontingent"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "genspark-25-usd-stufe",
@@ -49800,7 +49909,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Multi-Modell-Aggregator",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "genspark-250-usd-stufe",
@@ -50696,7 +50806,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Credit-Mengenstufe",
         "Datenschutz-Schwäche"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "z-ai-free",
@@ -51598,7 +51709,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Coding-Spezialist",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "z-ai-lite",
@@ -52511,6 +52623,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Nur Mengenstufe",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "GLM Code"
       ]
     },
     {
@@ -53410,6 +53525,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Nur Mengenstufe",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "GLM Code"
       ]
     },
     {
@@ -54309,6 +54427,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Stark im Coding",
         "Nur Mengenstufe",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "GLM Code"
       ]
     },
     {
@@ -55207,7 +55328,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Multi-Modell-Aggregator",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "poe-4-99-usd-stufe",
@@ -56112,7 +56234,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur Punkte-Mengenstufe",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "poe-19-99-usd-stufe",
@@ -57011,7 +57134,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur Punkte-Mengenstufe",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "poe-49-99-usd-stufe",
@@ -57896,7 +58020,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur Punkte-Mengenstufe",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "poe-99-99-usd-stufe",
@@ -58777,7 +58902,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur Punkte-Mengenstufe",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "poe-249-99-usd-stufe",
@@ -59660,7 +59786,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur Punkte-Mengenstufe",
         "Wenig Automationen"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "minimax-free",
@@ -60548,6 +60675,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Coding-Spezialist",
         "Kaum Modellwahl"
+      ],
+      "mode_badges": [
+        "MiniMax Code"
       ]
     },
     {
@@ -61453,6 +61583,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Nur Mengenstufe",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "MiniMax Code"
       ]
     },
     {
@@ -62304,6 +62437,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Mengenstufe",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "MiniMax Code"
       ]
     },
     {
@@ -63125,6 +63261,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Mengenstufe",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "MiniMax Code"
       ]
     },
     {
@@ -63950,6 +64089,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Großer Funktionsumfang",
         "Nur Mengenstufe",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "MiniMax Code"
       ]
     },
     {
@@ -64810,7 +64952,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Gute Datensicherheit",
         "Multi-Modell-Aggregator",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "deutschlandgpt-pro",
@@ -65685,7 +65828,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Multi-Modell-Aggregator",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "deutschlandgpt-pro-x5",
@@ -66516,7 +66660,8 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Große Modellwahl",
         "Nur größeres KI-Budget",
         "Schwach im Coding"
-      ]
+      ],
+      "mode_badges": []
     },
     {
       "id": "github-copilot-free",
@@ -67344,6 +67489,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Geringe Wechselkosten",
         "Coding-Spezialist",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "Agent Mode"
       ]
     },
     {
@@ -68197,6 +68345,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Coding-Spezialist",
         "Wenig Automationen"
+      ],
+      "mode_badges": [
+        "Copilot Coding Agent"
       ]
     },
     {
@@ -69030,6 +69181,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Coding-Spezialist",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Copilot Coding Agent"
       ]
     },
     {
@@ -69831,6 +69985,9 @@ body.compact .chips,body.compact .hint{display:none}body.compact .rowmain{paddin
         "Starkes Plugin-Ökosystem",
         "Coding-Spezialist",
         "Datenschutz-Schwäche"
+      ],
+      "mode_badges": [
+        "Copilot Coding Agent"
       ]
     }
   ],
@@ -70002,6 +70159,7 @@ function normalizeEntry(e, originalIndex){
     country: countryFor(e),
     avatar: avatarFor(e),
     descriptors: Array.isArray(e.descriptors) ? e.descriptors.filter(x=>typeof x==='string'&&x.trim()).slice(0,3) : [],
+    modeBadges: Array.isArray(e.mode_badges) ? e.mode_badges.filter(x=>typeof x==='string'&&x.trim()) : [],
     museScore: reviewerScores.muse,
     meanScore,
     score: meanScore,
@@ -70059,7 +70217,7 @@ function entryValue(e){
 }
 function matches(e){
  const q=$('#search').value.trim().toLowerCase(), cat=$('#category').value, price=$('#price').value, status=$('#status').value;
- if(q && !(`${e.provider||''} ${e.product} ${e.plan} ${e.displayName||''} ${e.category} ${(e.tags||[]).join(' ')}`.toLowerCase().includes(q)))return false;
+ if(q && !(`${e.provider||''} ${e.product} ${e.plan} ${e.displayName||''} ${e.category} ${(e.tags||[]).join(' ')} ${(e.modeBadges||[]).join(' ')}`.toLowerCase().includes(q)))return false;
  if(cat && e.category!==cat && !e.tags.includes(cat))return false;
  if(status==='scored' && e.meanScore===null)return false;
  if(['completed','provisional'].includes(status) && e.rawStatus!==status)return false;
@@ -70192,6 +70350,7 @@ function descriptorTone(text){
  if(/(stark|groß|gut|umfangreich|schnell|faire|viele|kostenlos)/.test(t)) return 'strong';
  return 'neutral';
 }
+function modeSlug(name){return String(name || '').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
 function rowHTML(e){
  const crit=activeCriterion(), critIdx=activeCriterionIndex();
  const value=entryValue(e);
@@ -70201,13 +70360,14 @@ function rowHTML(e){
  const countryChip=e.country?`<span class="chip country country-${esc(e.country.code.toLowerCase())}" title="${esc(e.country.note||e.country.country)}" aria-label="Entwicklungsland: ${esc(e.country.country)}">${FLAG_MARKUP[e.country.code]?`<span class="flag" aria-hidden="true"><svg viewBox="0 0 512 512" focusable="false">${FLAG_MARKUP[e.country.code]}</svg></span>`:`<span class="country-code">${esc(e.country.code)}</span>`}<span>${esc(e.country.country)}</span></span>`:'';
  const statusChip=e.rawStatus==='completed'?'<span class="chip status-small">abgeschlossen</span>':e.status==='pilot'?'<span class="chip status-small">Pilot · ausstehend</span>':e.rawStatus==='provisional'?'':'<span class="chip status-small">ausstehend</span>';
  const descChips=e.descriptors&&e.descriptors.length?`<span class="descriptors" aria-label="Stärken und Schwächen">${e.descriptors.map(t=>`<span class="desc-chip ${descriptorTone(t)}">${esc(t)}</span>`).join('')}</span>`:'';
+ const modeChips=e.modeBadges&&e.modeBadges.length?e.modeBadges.map(m=>`<span class="mode-badge mode-${modeSlug(m)}" title="Im Tarif enthaltener Coding-/Agentenmodus: ${esc(m)}">${esc(m)}</span>`).join(''):'';
  const reviewerCells=REVIEWER_KEYS.map(key=>`<span class="reviewer-score" title="${esc(reviewerLabel(key))}"><small>${esc(reviewerLabel(key))}</small><b>${fmt(e.reviewerScores[key])}</b></span>`).join('');
  const scoreCell=crit
   ? `<span class="mean-score"><small>Kriterium ${critIdx+1} · max. ${crit.max} P. · ${e.criteria[critIdx]?.critSource==='mean'?'Prüfer-Mittelwert':'nur Muse'}</small><b>${value==null?'–':`${fmt(value)} / ${crit.max}`}</b><span class="bar"><i style="width:${pct}%"></i></span></span>`
   : `<span class="mean-score"><small>Mittelwert</small><b>${fmtMean(e.meanScore)}</b><span class="bar"><i style="width:${pct}%"></i></span></span>`;
  return `<article class="row" data-row="${e.id}"><button class="rowmain" aria-expanded="false" data-toggle="${e.id}" aria-label="${esc(e.product)} ${esc(e.plan)}, ${crit?`${esc(crit.name)} ${value==null?'kein zählender Wert':`${fmt(value)} von ${crit.max} Punkten`}`:`Mittelwert ${fmtMean(e.meanScore)}`}, Details aufklappen">
  <span class="identity"><span class="rank ${ranked?'':'pending'}" aria-label="${ranked?`Platz ${e.rank}`:'Noch kein Platz'}">${ranked?e.rank:'–'}</span>${e.avatar.logo?`<span class="avatar logo" title="${esc(e.provider)}" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">${e.avatar.logo}</svg></span>`:`<span class="avatar" style="--avatar-bg:${esc(e.avatar.bg)}" title="${esc(e.provider)}" aria-hidden="true">${esc(e.avatar.mark)}</span>`}</span>
- <span class="namewrap"><span class="name-line"><span class="name">${esc(e.product)}</span> <span class="plan">· ${esc(e.plan)}</span></span>${descChips}<span class="chips">${countChip}${countryChip}${statusChip}<span class="chip">${esc(e.category)}</span>${e.tags.filter(t=>!/^batch\b/i.test(String(t).trim())).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</span></span>
+ <span class="namewrap"><span class="name-line"><span class="name">${esc(e.product)}</span> <span class="plan">· ${esc(e.plan)}</span></span>${descChips}<span class="chips">${countChip}${countryChip}${statusChip}<span class="chip">${esc(e.category)}</span>${modeChips}${e.tags.filter(t=>!/^batch\b/i.test(String(t).trim())).map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</span></span>
  <span class="pricecol price">${esc(e.priceLabel)}</span>
  <span class="reviewers">${reviewerCells}</span>
  ${scoreCell}
